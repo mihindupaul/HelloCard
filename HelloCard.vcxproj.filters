@@ -1,163 +1,172 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <Filter Include="Source Files">
-      <UniqueIdentifier>{8ffa3d08-89df-405f-9da5-b00bcbc34bd4}</UniqueIdentifier>
-      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    <Filter Include="App (Win32 UI)">
+      <UniqueIdentifier>{96a01478-eda5-5fe6-9d3c-fef529490e7a}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Header Files">
-      <UniqueIdentifier>{b8899958-7928-4bdf-9963-01a11275a4c3}</UniqueIdentifier>
-      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    <Filter Include="App (Win32 UI)\Resources">
+      <UniqueIdentifier>{4dba1e88-ac0c-56b9-82f4-7d8834e4f9f6}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Resource Files">
-      <UniqueIdentifier>{f8d4193e-1e35-45c6-b80b-03f0a8b620e7}</UniqueIdentifier>
-      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe</Extensions>
+    <Filter Include="Core">
+      <UniqueIdentifier>{e37c79bf-cf05-5629-a17d-00fa5aedf0fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Telephony (Dialogic)">
+      <UniqueIdentifier>{dff74b3d-699f-5485-b140-82cdd229d07b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Call Flow">
+      <UniqueIdentifier>{0b6cc9d5-449d-525b-8375-c077865acc1e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Tritel IVR">
+      <UniqueIdentifier>{2c6e6b0f-7c0a-5112-9ca0-dfa0ec48149a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data Access">
+      <UniqueIdentifier>{47301414-f21c-5781-9d20-1f32617b90fb}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="answermachine.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\callflow\answermachine.cpp">
+      <Filter>Call Flow</Filter>
     </ClCompile>
-    <ClCompile Include="CallProcessor.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\callflow\CallProcessor.cpp">
+      <Filter>Call Flow</Filter>
     </ClCompile>
-    <ClCompile Include="Configuration.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\core\Configuration.cpp">
+      <Filter>Core</Filter>
     </ClCompile>
-    <ClCompile Include="CriticalSection.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\core\CriticalSection.cpp">
+      <Filter>Core</Filter>
     </ClCompile>
-    <ClCompile Include="DatabaseSupport2.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\data\DatabaseSupport2.cpp">
+      <Filter>Data Access</Filter>
     </ClCompile>
-    <ClCompile Include="HelloCard.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\app\HelloCard.cpp">
+      <Filter>App (Win32 UI)</Filter>
     </ClCompile>
-    <ClCompile Include="Line.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\telephony\Line.cpp">
+      <Filter>Telephony (Dialogic)</Filter>
     </ClCompile>
-    <ClCompile Include="LineConnector.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\callflow\LineConnector.cpp">
+      <Filter>Call Flow</Filter>
     </ClCompile>
-    <ClCompile Include="LineHandler.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\callflow\LineHandler.cpp">
+      <Filter>Call Flow</Filter>
     </ClCompile>
-    <ClCompile Include="ObservableMixin.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\telephony\ObservableMixin.cpp">
+      <Filter>Telephony (Dialogic)</Filter>
     </ClCompile>
-    <ClCompile Include="PhoneLine.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\telephony\PhoneLine.cpp">
+      <Filter>Telephony (Dialogic)</Filter>
     </ClCompile>
-    <ClCompile Include="SS7Line.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\telephony\SS7Line.cpp">
+      <Filter>Telephony (Dialogic)</Filter>
     </ClCompile>
-    <ClCompile Include="StdAfx.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\app\StdAfx.cpp">
+      <Filter>App (Win32 UI)</Filter>
     </ClCompile>
-    <ClCompile Include="timer.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\app\timer.cpp">
+      <Filter>App (Win32 UI)</Filter>
     </ClCompile>
-    <ClCompile Include="Tone.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\telephony\Tone.cpp">
+      <Filter>Telephony (Dialogic)</Filter>
     </ClCompile>
-    <ClCompile Include="TritelCallConnector.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\tritel\TritelCallConnector.cpp">
+      <Filter>Tritel IVR</Filter>
     </ClCompile>
-    <ClCompile Include="tritelivr.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\tritel\tritelivr.cpp">
+      <Filter>Tritel IVR</Filter>
     </ClCompile>
-    <ClCompile Include="TritelLineManager.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="src\tritel\TritelLineManager.cpp">
+      <Filter>Tritel IVR</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ResourceCompile Include="HelloCard.rc">
-      <Filter>Source Files</Filter>
+    <ClInclude Include="src\callflow\answermachine.h">
+      <Filter>Call Flow</Filter>
+    </ClInclude>
+    <ClInclude Include="src\callflow\CallProcessor.h">
+      <Filter>Call Flow</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\Configuration.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\criticalsection.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\data\DatabaseSupport.h">
+      <Filter>Data Access</Filter>
+    </ClInclude>
+    <ClInclude Include="src\data\DatabaseSupport2.h">
+      <Filter>Data Access</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\HelloCard.h">
+      <Filter>App (Win32 UI)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\telephony\ILineObserver.h">
+      <Filter>Telephony (Dialogic)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\telephony\Line.h">
+      <Filter>Telephony (Dialogic)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\callflow\LineConnector.h">
+      <Filter>Call Flow</Filter>
+    </ClInclude>
+    <ClInclude Include="src\callflow\LineHandler.h">
+      <Filter>Call Flow</Filter>
+    </ClInclude>
+    <ClInclude Include="src\telephony\ObservableMixin.h">
+      <Filter>Telephony (Dialogic)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\telephony\PhoneLine.h">
+      <Filter>Telephony (Dialogic)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\resource.h">
+      <Filter>App (Win32 UI)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\telephony\SS7Line.h">
+      <Filter>Telephony (Dialogic)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\StdAfx.h">
+      <Filter>App (Win32 UI)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\telephony\TerminationParam.h">
+      <Filter>Telephony (Dialogic)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\timer.h">
+      <Filter>App (Win32 UI)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\telephony\Tone.h">
+      <Filter>Telephony (Dialogic)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\tritel\tritel.h">
+      <Filter>Tritel IVR</Filter>
+    </ClInclude>
+    <ClInclude Include="src\tritel\TritelCallConnector.h">
+      <Filter>Tritel IVR</Filter>
+    </ClInclude>
+    <ClInclude Include="src\tritel\tritelivr.h">
+      <Filter>Tritel IVR</Filter>
+    </ClInclude>
+    <ClInclude Include="src\tritel\TritelLineManager.h">
+      <Filter>Tritel IVR</Filter>
+    </ClInclude>
+    <ClInclude Include="src\tritel\VoiceHeader.h">
+      <Filter>Tritel IVR</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="src\app\HelloCard.rc">
+      <Filter>App (Win32 UI)</Filter>
     </ResourceCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="answermachine.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="CallProcessor.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Configuration.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="criticalsection.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="DatabaseSupport.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="DatabaseSupport2.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="HelloCard.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="ILineObserver.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Line.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="LineConnector.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="LineHandler.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="ObservableMixin.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="PhoneLine.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="resource.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="SS7Line.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="StdAfx.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="TerminationParam.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="timer.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Tone.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="tritel.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="TritelCallConnector.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="tritelivr.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="TritelLineManager.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="VoiceHeader.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="bitmap2.bmp">
-      <Filter>Resource Files</Filter>
+    <None Include="src\app\res\bitmap2.bmp">
+      <Filter>App (Win32 UI)\Resources</Filter>
     </None>
-    <None Include="Phone13.ico">
-      <Filter>Resource Files</Filter>
+    <None Include="src\app\res\PHONE13.ICO">
+      <Filter>App (Win32 UI)\Resources</Filter>
     </None>
-    <None Include="PHONEON.ICO">
-      <Filter>Resource Files</Filter>
+    <None Include="src\app\res\PHONEON.ICO">
+      <Filter>App (Win32 UI)\Resources</Filter>
     </None>
   </ItemGroup>
 </Project>

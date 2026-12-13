@@ -64,7 +64,7 @@
     <ClCompile>
       <Optimization>MaxSpeed</Optimization>
       <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
-      <AdditionalIncludeDirectories>$(SolutionDir)log4cplus-1.0.2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)src\app;$(ProjectDir)src\core;$(ProjectDir)src\telephony;$(ProjectDir)src\callflow;$(ProjectDir)src\tritel;$(ProjectDir)src\data;$(SolutionDir)log4cplus-1.0.2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
       <PrecompiledHeader>Use</PrecompiledHeader>
@@ -98,7 +98,7 @@
     </Midl>
     <ClCompile>
       <Optimization>Disabled</Optimization>
-      <AdditionalIncludeDirectories>$(SolutionDir)log4cplus-1.0.2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)src\app;$(ProjectDir)src\core;$(ProjectDir)src\telephony;$(ProjectDir)src\callflow;$(ProjectDir)src\tritel;$(ProjectDir)src\data;$(SolutionDir)log4cplus-1.0.2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
       <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
@@ -128,79 +128,79 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="answermachine.cpp" />
-    <ClCompile Include="CallProcessor.cpp" />
-    <ClCompile Include="Configuration.cpp" />
-    <ClCompile Include="CriticalSection.cpp" />
-    <ClCompile Include="DatabaseSupport2.cpp" />
-    <ClCompile Include="HelloCard.cpp">
+    <ClCompile Include="src\callflow\answermachine.cpp" />
+    <ClCompile Include="src\callflow\CallProcessor.cpp" />
+    <ClCompile Include="src\core\Configuration.cpp" />
+    <ClCompile Include="src\core\CriticalSection.cpp" />
+    <ClCompile Include="src\data\DatabaseSupport2.cpp" />
+    <ClCompile Include="src\app\HelloCard.cpp">
       <Optimization Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Disabled</Optimization>
       <BasicRuntimeChecks Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">EnableFastChecks</BasicRuntimeChecks>
       <Optimization Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">MaxSpeed</Optimization>
     </ClCompile>
-    <ClCompile Include="Line.cpp" />
-    <ClCompile Include="LineConnector.cpp" />
-    <ClCompile Include="LineHandler.cpp" />
-    <ClCompile Include="ObservableMixin.cpp" />
-    <ClCompile Include="PhoneLine.cpp">
+    <ClCompile Include="src\telephony\Line.cpp" />
+    <ClCompile Include="src\callflow\LineConnector.cpp" />
+    <ClCompile Include="src\callflow\LineHandler.cpp" />
+    <ClCompile Include="src\telephony\ObservableMixin.cpp" />
+    <ClCompile Include="src\telephony\PhoneLine.cpp">
       <Optimization Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Disabled</Optimization>
       <BasicRuntimeChecks Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">EnableFastChecks</BasicRuntimeChecks>
       <Optimization Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">MaxSpeed</Optimization>
     </ClCompile>
-    <ClCompile Include="SS7Line.cpp" />
-    <ClCompile Include="StdAfx.cpp">
+    <ClCompile Include="src\telephony\SS7Line.cpp" />
+    <ClCompile Include="src\app\StdAfx.cpp">
       <Optimization Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Disabled</Optimization>
       <BasicRuntimeChecks Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">EnableFastChecks</BasicRuntimeChecks>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
       <Optimization Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">MaxSpeed</Optimization>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
     </ClCompile>
-    <ClCompile Include="timer.cpp" />
-    <ClCompile Include="Tone.cpp" />
-    <ClCompile Include="TritelCallConnector.cpp" />
-    <ClCompile Include="tritelivr.cpp" />
-    <ClCompile Include="TritelLineManager.cpp" />
+    <ClCompile Include="src\app\timer.cpp" />
+    <ClCompile Include="src\telephony\Tone.cpp" />
+    <ClCompile Include="src\tritel\TritelCallConnector.cpp" />
+    <ClCompile Include="src\tritel\tritelivr.cpp" />
+    <ClCompile Include="src\tritel\TritelLineManager.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ResourceCompile Include="HelloCard.rc" />
+    <ResourceCompile Include="src\app\HelloCard.rc" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="answermachine.h" />
-    <ClInclude Include="CallProcessor.h" />
-    <ClInclude Include="Configuration.h" />
-    <ClInclude Include="criticalsection.h" />
-    <ClInclude Include="DatabaseSupport.h" />
-    <ClInclude Include="DatabaseSupport2.h" />
-    <ClInclude Include="HelloCard.h" />
-    <ClInclude Include="ILineObserver.h" />
-    <ClInclude Include="Line.h" />
-    <ClInclude Include="LineConnector.h" />
-    <ClInclude Include="LineHandler.h" />
-    <ClInclude Include="ObservableMixin.h" />
-    <ClInclude Include="PhoneLine.h" />
-    <ClInclude Include="resource.h" />
-    <ClInclude Include="SS7Line.h" />
-    <ClInclude Include="StdAfx.h" />
-    <ClInclude Include="TerminationParam.h" />
-    <ClInclude Include="timer.h" />
-    <ClInclude Include="Tone.h" />
-    <ClInclude Include="tritel.h" />
-    <ClInclude Include="TritelCallConnector.h" />
-    <ClInclude Include="tritelivr.h" />
-    <ClInclude Include="TritelLineManager.h" />
-    <ClInclude Include="VoiceHeader.h" />
+    <ClInclude Include="src\callflow\answermachine.h" />
+    <ClInclude Include="src\callflow\CallProcessor.h" />
+    <ClInclude Include="src\core\Configuration.h" />
+    <ClInclude Include="src\core\criticalsection.h" />
+    <ClInclude Include="src\data\DatabaseSupport.h" />
+    <ClInclude Include="src\data\DatabaseSupport2.h" />
+    <ClInclude Include="src\app\HelloCard.h" />
+    <ClInclude Include="src\telephony\ILineObserver.h" />
+    <ClInclude Include="src\telephony\Line.h" />
+    <ClInclude Include="src\callflow\LineConnector.h" />
+    <ClInclude Include="src\callflow\LineHandler.h" />
+    <ClInclude Include="src\telephony\ObservableMixin.h" />
+    <ClInclude Include="src\telephony\PhoneLine.h" />
+    <ClInclude Include="src\app\resource.h" />
+    <ClInclude Include="src\telephony\SS7Line.h" />
+    <ClInclude Include="src\app\StdAfx.h" />
+    <ClInclude Include="src\telephony\TerminationParam.h" />
+    <ClInclude Include="src\app\timer.h" />
+    <ClInclude Include="src\telephony\Tone.h" />
+    <ClInclude Include="src\tritel\tritel.h" />
+    <ClInclude Include="src\tritel\TritelCallConnector.h" />
+    <ClInclude Include="src\tritel\tritelivr.h" />
+    <ClInclude Include="src\tritel\TritelLineManager.h" />
+    <ClInclude Include="src\tritel\VoiceHeader.h" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="bitmap2.bmp" />
-    <None Include="Phone13.ico" />
-    <None Include="PHONEON.ICO" />
+    <None Include="src\app\res\bitmap2.bmp" />
+    <None Include="src\app\res\PHONE13.ICO" />
+    <None Include="src\app\res\PHONEON.ICO" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
   <ProjectExtensions>
     <VisualStudio>
-      <UserProperties RESOURCE_FILE="HelloCard.rc" />
+      <UserProperties RESOURCE_FILE="src\app\HelloCard.rc" />
     </VisualStudio>
   </ProjectExtensions>
 </Project>

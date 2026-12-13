@@ -4,7 +4,7 @@ VisualStudioVersion = 15.0.28307.572
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "HelloCard", "HelloCard.vcxproj", "{6AC43776-FCEC-49D3-9FBA-C1AD07338DAA}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tester", "tester\tester.vcxproj", "{38B003D8-4BDF-4C1C-BE3A-F1B15556CAA9}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tester", "tools\tester\tester.vcxproj", "{38B003D8-4BDF-4C1C-BE3A-F1B15556CAA9}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
